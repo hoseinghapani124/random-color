@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 350px;
+    background-color: red;
+    flex-direction: column;
+}
+.background{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+}
+button{
+    display: block;
+    background-color: lightgreen;
+    border: none;
+    padding: 20px;
+    width: fit-content;
+}
+button:hover{
+    background-color: green;
+}
+.rgb{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
